@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" fill="none">
+  <defs>
+    <linearGradient id="broccoli" x1="58" y1="49" x2="123" y2="137" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#88a85b"/>
+      <stop offset=".55" stop-color="#4f773d"/>
+      <stop offset="1" stop-color="#29432d"/>
+    </linearGradient>
+    <linearGradient id="pepper" x1="176" y1="55" x2="248" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fa7452"/>
+      <stop offset=".55" stop-color="#d54432"/>
+      <stop offset="1" stop-color="#8f3028"/>
+    </linearGradient>
+    <linearGradient id="yellowPepper" x1="81" y1="143" x2="151" y2="207" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6c756"/>
+      <stop offset=".55" stop-color="#eaa43a"/>
+      <stop offset="1" stop-color="#ae652b"/>
+    </linearGradient>
+    <linearGradient id="zucchini" x1="163" y1="145" x2="226" y2="211" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#97b567"/>
+      <stop offset=".5" stop-color="#62894c"/>
+      <stop offset="1" stop-color="#3e5e3a"/>
+    </linearGradient>
+    <linearGradient id="mushroom" x1="206" y1="133" x2="258" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f0ddbd"/>
+      <stop offset=".62" stop-color="#c5a889"/>
+      <stop offset="1" stop-color="#8e735d"/>
+    </linearGradient>
+    <filter id="foodShadow" x="30" y="12" width="246" height="222" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".28"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="normal"/>
+    </filter>
+  </defs>
+  <g filter="url(#foodShadow)">
+    <path d="M92 93c-2 17 2 32 11 43 7-14 10-29 7-44l-18 1Z" fill="#78934c"/>
+    <circle cx="91" cy="72" r="20" fill="url(#broccoli)"/>
+    <circle cx="72" cy="82" r="17" fill="url(#broccoli)"/>
+    <circle cx="108" cy="84" r="18" fill="url(#broccoli)"/>
+    <circle cx="86" cy="96" r="16" fill="url(#broccoli)"/>
+    <circle cx="62" cy="72" r="12" fill="#71954c"/>
+    <circle cx="101" cy="62" r="13" fill="#71954c"/>
+    <path d="M78 70c4-7 11-10 18-8M98 82c3-5 7-7 11-7M68 82c3-5 6-7 10-8" stroke="#bfd083" stroke-opacity=".62" stroke-width="2" stroke-linecap="round"/>
+
+    <path d="M179 67c11-9 24-9 32 0 8 9 10 22 5 31-5 10-14 16-25 16-8 0-13-5-13-12 0-8 9-12 9-20 0-5-5-9-8-15Z" fill="url(#pepper)"/>
+    <path d="M205 102c8-10 20-12 29-5 9 6 11 16 6 24-5 8-15 12-24 8-9-3-15-16-11-27Z" fill="#d84a36"/>
+    <path d="M189 74c5-5 12-7 17-5M209 110c5-4 12-5 17-3" stroke="#ffb184" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m193 64 6-8 5 9" fill="#6c8c42"/>
+
+    <path d="M88 156c10-8 20-9 31-2l15 11c5 4 5 10 1 14-4 4-9 4-14 1l-20-10c-6-3-13-7-13-14Z" fill="url(#yellowPepper)"/>
+    <path d="M111 178c8-5 17-5 24 1l10 8c5 4 5 10 1 14-4 4-9 4-14 1l-18-11c-6-4-8-9-3-13Z" fill="#e2a33d"/>
+    <path d="m99 158 24 16M119 182l15 10" stroke="#ffe18b" stroke-opacity=".72" stroke-width="2.5" stroke-linecap="round"/>
+
+    <ellipse cx="176" cy="166" rx="20" ry="23" transform="rotate(-23 176 166)" fill="url(#zucchini)"/>
+    <ellipse cx="176" cy="166" rx="12" ry="15" transform="rotate(-23 176 166)" fill="#d5dca0"/>
+    <ellipse cx="176" cy="166" rx="7" ry="9" transform="rotate(-23 176 166)" fill="#f3e7ae"/>
+    <ellipse cx="207" cy="187" rx="18" ry="21" transform="rotate(18 207 187)" fill="url(#zucchini)"/>
+    <ellipse cx="207" cy="187" rx="10" ry="14" transform="rotate(18 207 187)" fill="#d5dca0"/>
+    <ellipse cx="207" cy="187" rx="5" ry="8" transform="rotate(18 207 187)" fill="#f3e7ae"/>
+
+    <path d="M223 145c2-13 12-21 23-19 10 2 16 12 13 22-2 8-12 13-22 11-9-1-15-6-14-14Z" fill="url(#mushroom)"/>
+    <path d="M235 151v14c0 5 4 8 9 7 4-1 6-4 5-8l-1-12" fill="#e8d5b8"/>
+    <path d="M225 142c4-8 11-12 18-10" stroke="#fff0d3" stroke-opacity=".78" stroke-width="2" stroke-linecap="round"/>
+    <path d="M228 184c1-10 10-17 20-16 10 1 16 9 14 18-2 8-11 13-20 12-9-1-15-6-14-14Z" fill="#d2b798"/>
+    <path d="M240 191v12c0 4 3 6 7 5 3-1 5-3 4-7l-1-11" fill="#ead7bb"/>
+    <path d="M232 183c4-7 10-10 16-9" stroke="#fff0d3" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+
+    <path d="M137 111c5-9 14-12 22-8 7 4 9 12 5 19-4 7-12 9-20 5-7-3-11-9-7-16Z" fill="#e89c43"/>
+    <path d="m140 111 19 10" stroke="#ffd28a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+    <path d="M143 131c4-7 11-9 17-6 6 3 8 10 5 16-4 6-11 8-17 4-6-3-8-8-5-14Z" fill="#d34c37"/>
+    <path d="m147 133 14 7" stroke="#ff9a76" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+    <path d="M124 204c6-7 14-8 20-4 6 5 6 12 1 18-5 5-13 6-19 1-5-4-6-10-2-15Z" fill="#75a156"/>
+    <path d="M129 205c4-4 9-5 13-2" stroke="#c3d58c" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

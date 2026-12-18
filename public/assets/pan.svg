@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+  <defs>
+    <linearGradient id="handle" x1="233" y1="8" x2="278" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#777a76"/>
+      <stop offset=".18" stop-color="#3c403e"/>
+      <stop offset=".64" stop-color="#232725"/>
+      <stop offset="1" stop-color="#111413"/>
+    </linearGradient>
+    <linearGradient id="handleEdge" x1="236" y1="10" x2="267" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c5c6bf" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#8f928c" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="panBody" cx="0" cy="0" r="1" gradientTransform="matrix(0 157 -157 0 250 305)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#555a56"/>
+      <stop offset=".56" stop-color="#343936"/>
+      <stop offset=".83" stop-color="#252a28"/>
+      <stop offset=".94" stop-color="#141817"/>
+      <stop offset="1" stop-color="#777a73"/>
+    </radialGradient>
+    <radialGradient id="cookingSurface" cx="0" cy="0" r="1" gradientTransform="matrix(0 142 -142 0 250 305)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4a4e4b"/>
+      <stop offset=".7" stop-color="#353a37"/>
+      <stop offset="1" stop-color="#282d2a"/>
+    </radialGradient>
+    <linearGradient id="rimHighlight" x1="131" y1="185" x2="381" y2="425" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e4e3db" stop-opacity=".7"/>
+      <stop offset=".32" stop-color="#bfc1ba" stop-opacity=".15"/>
+      <stop offset=".72" stop-color="#dddcd5" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#deddd5" stop-opacity=".7"/>
+    </linearGradient>
+    <filter id="shadow" x="30" y="12" width="440" height="490" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <ellipse cx="250" cy="327" rx="155" ry="160" fill="#000" fill-opacity=".52" filter="url(#shadow)"/>
+  <path d="M228 200V41c0-25 10-40 22-40s22 15 22 40v159h-44Z" fill="#0b0d0c" fill-opacity=".62"/>
+  <path d="M231 194V45c0-21 8-34 19-34s19 13 19 34v149l-19 20-19-20Z" fill="url(#handle)"/>
+  <path d="M233.5 188V45c0-17 5.5-28 13.5-30" stroke="url(#handleEdge)" stroke-width="2"/>
+  <path d="M230 188h40v19c0 12-9 22-20 22s-20-10-20-22v-19Z" fill="#202523" stroke="#8f938c" stroke-opacity=".42" stroke-width="2"/>
+  <circle cx="250" cy="207" r="4" fill="#969992"/>
+  <circle cx="250" cy="207" r="1.5" fill="#333735"/>
+  <circle cx="250" cy="305" r="152" fill="url(#panBody)" stroke="#a9aaa2" stroke-opacity=".67" stroke-width="3"/>
+  <circle cx="250" cy="305" r="143" stroke="url(#rimHighlight)" stroke-width="1.5"/>
+  <circle cx="250" cy="305" r="136" fill="url(#cookingSurface)" stroke="#111514" stroke-opacity=".75" stroke-width="2"/>
+  <circle cx="250" cy="305" r="130" stroke="#c1c2ba" stroke-opacity=".1"/>
+  <path d="M122 275a131 131 0 0 1 256 0" stroke="#e4e2d9" stroke-opacity=".11" stroke-width="2"/>
+  <path d="M136 357a123 123 0 0 0 228 0" stroke="#090b0a" stroke-opacity=".35" stroke-width="4"/>
+</svg>
